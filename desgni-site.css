@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(12, 111, 31);
+}
+h1{
+    color:#6eafff;
+    text-align:center;
+    font-family: Impact;
+}
+p{
+
+    height: 800px;
+    background-repeat: no-repeat;
+    text-align: center;
+    color:rgb(202, 226, 22);
+}
